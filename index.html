@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h>Image Gallery</h>
+    </header>
+
+    <!-- Upload Button -->
+    <div class="upload-section">
+        <input type="file" id="uploadInput" accept="image/*">
+        <button onclick="uploadImage()">Upload Image</button>
+    </div>
+
+    <!-- Gallery Container -->
+    <section class="gallery" id="gallery"></section>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modal-img">
+        <button id="prevBtn" onclick="prevImage()">&#10094;</button>
+        <button id="nextBtn" onclick="nextImage()">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Developed by VIVEK KUMAR</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
